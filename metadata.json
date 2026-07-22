@@ -1,0 +1,6 @@
+{
+  "name": "Nova Cargo",
+  "description": "A high-performance global logistics and cross-border shipment tracking platform equipped with automated compliance tools, rates calculators, and an AI logistical agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
